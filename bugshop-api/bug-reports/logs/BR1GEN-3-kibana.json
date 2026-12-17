@@ -1,0 +1,109 @@
+{
+  "_index": "bugshop-logs-2026.11.15",
+  "_id": "RpoP4aEBez9odXKzNoqM",
+  "_version": 1,
+  "_source": {
+    "@timestamp": "2026-11-15T21:13:47.886Z",
+    "method": "POST",
+    "log": {
+      "file": {
+        "path": "/logs/api.log",
+        "device_id": "2096",
+        "inode": "221025"
+      }
+    },
+    "path": "/api/auth/register",
+    "service": "api",
+    "message": "POST /api/auth/register → 500",
+    "client_ip": "172.18.0.1",
+    "logger": "api",
+    "duration_ms": 119.3,
+    "route": "/api/auth/register",
+    "status": 500,
+    "level": "ERROR",
+    "request_id": "1c795fccbebe4adb"
+  },
+  "fields": {
+    "logger": [
+      "api"
+    ],
+    "client_ip.keyword": [
+      "172.18.0.1"
+    ],
+    "log.file.inode.keyword": [
+      "221025"
+    ],
+    "path": [
+      "/api/auth/register"
+    ],
+    "route.keyword": [
+      "/api/auth/register"
+    ],
+    "log.file.device_id": [
+      "2096"
+    ],
+    "client_ip": [
+      "172.18.0.1"
+    ],
+    "log.file.device_id.keyword": [
+      "2096"
+    ],
+    "method.keyword": [
+      "POST"
+    ],
+    "service.keyword": [
+      "api"
+    ],
+    "log.file.path.keyword": [
+      "/logs/api.log"
+    ],
+    "request_id.keyword": [
+      "1c795fccbebe4adb"
+    ],
+    "method": [
+      "POST"
+    ],
+    "level": [
+      "ERROR"
+    ],
+    "message": [
+      "POST /api/auth/register → 500"
+    ],
+    "duration_ms": [
+      119.3
+    ],
+    "@timestamp": [
+      "2026-11-15T21:13:47.886Z"
+    ],
+    "route": [
+      "/api/auth/register"
+    ],
+    "level.keyword": [
+      "ERROR"
+    ],
+    "log.file.inode": [
+      "221025"
+    ],
+    "service": [
+      "api"
+    ],
+    "log.file.path": [
+      "/logs/api.log"
+    ],
+    "logger.keyword": [
+      "api"
+    ],
+    "message.keyword": [
+      "POST /api/auth/register → 500"
+    ],
+    "request_id": [
+      "1c795fccbebe4adb"
+    ],
+    "path.keyword": [
+      "/api/auth/register"
+    ],
+    "status": [
+      500
+    ]
+  }
+}

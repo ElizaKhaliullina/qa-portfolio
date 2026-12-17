@@ -1,0 +1,116 @@
+{
+  "_index": "bugshop-logs-2026.11.26",
+  "_id": "xmqPFqIBZLZVifTKbiuI",
+  "_version": 1,
+  "_source": {
+    "@timestamp": "2026-11-26T06:33:41.766Z",
+    "status": 500,
+    "route": "/api/products",
+    "log": {
+      "file": {
+        "path": "/logs/api.log",
+        "device_id": "2096",
+        "inode": "221025"
+      }
+    },
+    "message": "GET /api/products → 500",
+    "method": "GET",
+    "duration_ms": 26.8,
+    "query": "search=%&category=&page=1&size=10&sort=id",
+    "client_ip": "172.18.0.1",
+    "path": "/api/products",
+    "logger": "api",
+    "level": "ERROR",
+    "service": "api",
+    "request_id": "735c0cea9f4246af"
+  },
+  "fields": {
+    "logger": [
+      "api"
+    ],
+    "client_ip.keyword": [
+      "172.18.0.1"
+    ],
+    "log.file.inode.keyword": [
+      "221025"
+    ],
+    "path": [
+      "/api/products"
+    ],
+    "route.keyword": [
+      "/api/products"
+    ],
+    "log.file.device_id": [
+      "2096"
+    ],
+    "client_ip": [
+      "172.18.0.1"
+    ],
+    "log.file.device_id.keyword": [
+      "2096"
+    ],
+    "method.keyword": [
+      "GET"
+    ],
+    "service.keyword": [
+      "api"
+    ],
+    "log.file.path.keyword": [
+      "/logs/api.log"
+    ],
+    "request_id.keyword": [
+      "735c0cea9f4246af"
+    ],
+    "method": [
+      "GET"
+    ],
+    "level": [
+      "ERROR"
+    ],
+    "query": [
+      "search=%&category=&page=1&size=10&sort=id"
+    ],
+    "message": [
+      "GET /api/products → 500"
+    ],
+    "duration_ms": [
+      26.8
+    ],
+    "@timestamp": [
+      "2026-11-26T06:33:41.766Z"
+    ],
+    "route": [
+      "/api/products"
+    ],
+    "level.keyword": [
+      "ERROR"
+    ],
+    "log.file.inode": [
+      "221025"
+    ],
+    "service": [
+      "api"
+    ],
+    "log.file.path": [
+      "/logs/api.log"
+    ],
+    "logger.keyword": [
+      "api"
+    ],
+    "message.keyword": [
+      "GET /api/products → 500"
+    ],
+    "query.keyword": [
+      "search=%&category=&page=1&size=10&sort=id"
+    ],
+    "request_id": [
+      "735c0cea9f4246af"
+    ],
+    "path.keyword": [
+      "/api/products"
+    ],
+    "status": [
+      500
+    ]
+  }
+}
