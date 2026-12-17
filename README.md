@@ -8,7 +8,7 @@
 
 | Проект | Что делала | Инструменты |
 |---|---|---|
-| [BugShop — API интернет-магазина](bugshop-api/) | Тестирование REST API и UI по спецификации с пронумерованными требованиями, чек-листы в [Miro](https://miro.com/app/board/uXjVEKOHkKM=/?share_link_id=799344906925), коллекция Postman с автотестами, баг-репорты с логами | Postman, Swagger, DBeaver (PostgreSQL), Kibana, GlitchTip, Chrome DevTools, Docker, Miro |
+| [BugShop — API интернет-магазина](bugshop-api/) | Тестирование REST API и UI по спецификации с пронумерованными требованиями, чек-листы в [Miro](https://miro.com/app/board/uXjVEKOHkKM=/?share_link_id=799344906925), коллекция Postman с автотестами, баг-репорты с логами. Учебный стенд, подготовленный с помощью ИИ и запущенный локально через Docker Compose: REST API, PostgreSQL, Kafka, Kibana, GlitchTip. | Postman, Swagger, DBeaver (PostgreSQL), Kibana, GlitchTip, Chrome DevTools, Miro |
 | [Realbugz — веб-форма, статья, интернет-магазин](realbugz/) | Чек-листы по требованиям (таблица и [Miro](https://miro.com/app/board/uXjVERqt_-A=/?share_link_id=184405397288): смоук-тест, регистрация и вход в магазине), баг-репорты по валидации полей, загрузке файлов и вёрстке | Chrome DevTools, кроссбраузерная проверка (Chrome, Edge, Firefox), Miro |
 | [My Demo App — Android-приложение](mobile-my-demo-app/) | Чек-листы в [Miro](https://miro.com/app/board/uXjVESovOIQ=/?share_link_id=394387171412), исследовательское тестирование на эмуляторе, баги навигации, жизненного цикла и адаптивности, разбор падений по logcat | Android Studio, ADB, logcat, Database Inspector, Jira, Miro |
 
